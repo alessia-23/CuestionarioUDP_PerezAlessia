@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #C9F0FF;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="vista.ControladorCuestionario">
+   <children>
+      <Label layoutX="97.0" layoutY="24.0" prefHeight="30.0" prefWidth="433.0" style="-fx-font-weight: bold;" text="CUESTIONARIO DESARROLLO DE SOFTWARE" textFill="#131d46">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblPregunta" layoutX="32.0" layoutY="39.0" prefHeight="72.0" prefWidth="564.0" text="Lea, analice y responda la siguiente pregunta: ">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="31.0" layoutY="130.0" text="Seleccione una respuesta: ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="rbD" layoutX="69.0" layoutY="261.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="460.0" text="Opción D">
+         <toggleGroup>
+            <ToggleGroup fx:id="grupo1" />
+         </toggleGroup>
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <Button fx:id="btnIniciar" layoutX="116.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="139.0" style="-fx-background-color: #4CAF50; -fx-background-radius: 12; -fx-text-fill: white;" text="Iniciar" onAction="#iniciarCuestionario">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnSiguiente" layoutX="346.0" layoutY="292.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="139.0" style="-fx-background-color: #5AC8FA; -fx-background-radius: 12; -fx-text-fill: white;" text="Siguiente" onAction="#siguientePregunta">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <RadioButton fx:id="rbC" layoutX="69.0" layoutY="223.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="460.0" text="Opción C" toggleGroup="$grupo1">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="rbB" layoutX="69.0" layoutY="188.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="460.0" text="Opción B" toggleGroup="$grupo1">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="rbA" layoutX="69.0" layoutY="154.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="460.0" text="Opción A" toggleGroup="$grupo1">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </RadioButton>
+      <Label fx:id="lblResultado" layoutX="25.0" layoutY="324.0" prefHeight="72.0" prefWidth="549.0" text="Resultado final:  ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+   </children>
+</Pane>

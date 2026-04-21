@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Cliente_UDP/Cliente_UDP.iml" filepath="$PROJECT_DIR$/Cliente_UDP/Cliente_UDP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Cuestionario_UDP.iml" filepath="$PROJECT_DIR$/Cuestionario_UDP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Servidor_UDP/Servidor_UDP.iml" filepath="$PROJECT_DIR$/Servidor_UDP/Servidor_UDP.iml" />
+    </modules>
+  </component>
+</project>
